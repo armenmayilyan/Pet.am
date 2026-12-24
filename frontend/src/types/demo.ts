@@ -1,67 +1,71 @@
+import type { AnimalCategory, CategoryFilter } from '@/config/animal-categories'
+import type { Locale } from '@/i18n'
+
+/** A text given in every interface language. */
+export type L = Record<Locale, string>
+
+export type TopicKey = 'stories' | 'questions' | 'tips' | 'meetups'
+export type CityKey = 'yerevan' | 'gyumri' | 'vanadzor' | 'abovyan'
+export type StatKey = 'owners' | 'pets' | 'clinics' | 'postsWeek'
+
 export interface DemoStat {
-  label: string
-  value: string
+  key: StatKey
+  value: number
 }
 
 export interface DemoGroup {
   id: number
-  name: string
+  /** 'all' marks something meant for owners of any animal. */
+  category: CategoryFilter
+  name: L
   emoji: string
   members: number
 }
 
-export interface DemoPost {
-  id: number
-  author: string
-  initials: string
-  pet: string
-  city: string
-  time: string
-  topic: 'Истории' | 'Вопросы' | 'Советы' | 'Встречи'
-  text: string
-  photo: { emoji: string; tint: string } | null
-  likes: number
-  comments: number
-}
-
 export interface DemoOwner {
   id: number
-  name: string
-  initials: string
+  /** Their profile on the server. */
+  username: string
+  category: AnimalCategory
+  name: L
+  initials: L
   petEmoji: string
-  pet: string
-  district: string
-  interest: string
+  pet: L
+  district: L
+  interest: L
 }
 
 export interface DemoEvent {
   id: number
+  /** 'all' marks something meant for owners of any animal. */
+  category: CategoryFilter
   day: string
-  month: string
-  title: string
-  place: string
+  month: L
+  title: L
+  place: L
   going: number
 }
 
 export interface DemoClinic {
   id: number
-  name: string
-  city: string
-  address: string
+  name: L
+  city: CityKey
+  address: L
   rating: number
   reviews: number
-  hours: string
+  hours: L
   openNow: boolean
-  services: string[]
+  services: L[]
+  animals: AnimalCategory[]
   sponsored: boolean
 }
 
 export interface DemoAd {
   id: number
-  advertiser: string
+  advertiser: L
   emoji: string
-  title: string
-  text: string
-  cta: string
+  title: L
+  text: L
+  cta: L
   tint: string
 }
