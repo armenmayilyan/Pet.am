@@ -1,0 +1,945 @@
+{
+  "users": [
+    {
+      "key": "ani",
+      "username": "ani-mkrtchyan",
+      "joined_days_ago": 210,
+      "translations": {
+        "name": {
+          "hy": "Անի Մկրտչյան",
+          "ru": "Ани Мкртчян",
+          "en": "Ani Mkrtchyan"
+        },
+        "initials": {
+          "hy": "ԱՄ",
+          "ru": "АМ",
+          "en": "AM"
+        },
+        "city": {
+          "hy": "Երևան, Արաբկիր",
+          "ru": "Ереван, Арабкир",
+          "en": "Yerevan, Arabkir"
+        },
+        "bio": {
+          "hy": "Առաջին անգամ շուն եմ պահում։ Սովորում եմ Արչիի հետ միասին։",
+          "ru": "Впервые завела собаку. Учимся вместе с Арчи.",
+          "en": "First-time dog owner. Learning together with Archie."
+        },
+        "pets": [
+          {
+            "emoji": "🐕",
+            "name": {
+              "hy": "Արչի, գամփռ, 4 ամս.",
+              "ru": "Арчи, гампр, 4 мес.",
+              "en": "Archie, gampr, 4 mo."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": "tigran",
+      "username": "tigran-harutyunyan",
+      "joined_days_ago": 420,
+      "translations": {
+        "name": {
+          "hy": "Տիգրան Հարությունյան",
+          "ru": "Тигран Арутюнян",
+          "en": "Tigran Harutyunyan"
+        },
+        "initials": {
+          "hy": "ՏՀ",
+          "ru": "ТА",
+          "en": "TH"
+        },
+        "city": {
+          "hy": "Գյումրի",
+          "ru": "Гюмри",
+          "en": "Gyumri"
+        },
+        "bio": {
+          "hy": "Ծրագրավորող, կատվասեր։ Բարսը տան իսկական տերն է։",
+          "ru": "Программист и кошатник. Настоящий хозяин в доме — Барс.",
+          "en": "Developer and cat person. Bars is the real boss at home."
+        },
+        "pets": [
+          {
+            "emoji": "🐱",
+            "name": {
+              "hy": "Բարս, բրիտանական, 3 տարեկան",
+              "ru": "Барс, британец, 3 года",
+              "en": "Bars, British Shorthair, 3 y."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": "lilit",
+      "username": "lilit-karapetyan",
+      "joined_days_ago": 150,
+      "translations": {
+        "name": {
+          "hy": "Լիլիթ Կարապետյան",
+          "ru": "Лилит Карапетян",
+          "en": "Lilit Karapetyan"
+        },
+        "initials": {
+          "hy": "ԼԿ",
+          "ru": "ЛК",
+          "en": "LK"
+        },
+        "city": {
+          "hy": "Երևան, Դավթաշեն",
+          "ru": "Ереван, Давташен",
+          "en": "Yerevan, Davtashen"
+        },
+        "bio": {
+          "hy": "Կազմակերպում եմ փոքր ցեղատեսակների զբոսանքներ։ Միացեք։",
+          "ru": "Организую прогулки для маленьких пород. Присоединяйтесь!",
+          "en": "I organise walks for small breeds. Join us!"
+        },
+        "pets": [
+          {
+            "emoji": "🐩",
+            "name": {
+              "hy": "Լունա, թոյ-պուդել, 5 ամս.",
+              "ru": "Луна, той-пудель, 5 мес.",
+              "en": "Luna, toy poodle, 5 mo."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": "gayane",
+      "username": "gayane-sargsyan",
+      "joined_days_ago": 600,
+      "translations": {
+        "name": {
+          "hy": "Գայանե Սարգսյան",
+          "ru": "Гаяне Саргсян",
+          "en": "Gayane Sargsyan"
+        },
+        "initials": {
+          "hy": "ԳՍ",
+          "ru": "ГС",
+          "en": "GS"
+        },
+        "city": {
+          "hy": "Աբովյան",
+          "ru": "Абовян",
+          "en": "Abovyan"
+        },
+        "bio": {
+          "hy": "Կինոլոգ։ Կիսվում եմ խնամքի և վարժեցման խորհուրդներով։",
+          "ru": "Кинолог. Делюсь советами по уходу и дрессировке.",
+          "en": "Dog trainer. I share care and training tips."
+        },
+        "pets": [
+          {
+            "emoji": "🦮",
+            "name": {
+              "hy": "Զանգակ, ռետրիվեր, 2 տարեկան",
+              "ru": "Зангак, ретривер, 2 года",
+              "en": "Zangak, retriever, 2 y."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": "aram",
+      "username": "aram-petrosyan",
+      "joined_days_ago": 540,
+      "translations": {
+        "name": {
+          "hy": "Արամ Պետրոսյան",
+          "ru": "Арам Петросян",
+          "en": "Aram Petrosyan"
+        },
+        "initials": {
+          "hy": "ԱՊ",
+          "ru": "АП",
+          "en": "AP"
+        },
+        "city": {
+          "hy": "Վանաձոր",
+          "ru": "Ванадзор",
+          "en": "Vanadzor"
+        },
+        "bio": {
+          "hy": "Անասնաբույժ։ Պատասխանում եմ հարցերին, երբ ժամանակ եմ ունենում։",
+          "ru": "Ветеринар. Отвечаю на вопросы, когда есть время.",
+          "en": "Veterinarian. I answer questions when I have time."
+        },
+        "pets": [
+          {
+            "emoji": "🦜",
+            "name": {
+              "hy": "Քեշա, ալիքավոր թութակ",
+              "ru": "Кеша, волнистый попугай",
+              "en": "Kesha, budgerigar"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": "mariam",
+      "username": "mariam-grigoryan",
+      "joined_days_ago": 95,
+      "translations": {
+        "name": {
+          "hy": "Մարիամ Գրիգորյան",
+          "ru": "Мариам Григорян",
+          "en": "Mariam Grigoryan"
+        },
+        "initials": {
+          "hy": "ՄԳ",
+          "ru": "МГ",
+          "en": "MG"
+        },
+        "city": {
+          "hy": "Երևան, Կենտրոն",
+          "ru": "Ереван, Кентрон",
+          "en": "Yerevan, Kentron"
+        },
+        "bio": {
+          "hy": "Նուրիին վերցրել եմ ապաստարանից։ Լավագույն որոշումն էր։",
+          "ru": "Взяла Нури из приюта. Лучшее решение в жизни.",
+          "en": "Adopted Nuri from a shelter. Best decision ever."
+        },
+        "pets": [
+          {
+            "emoji": "🐈",
+            "name": {
+              "hy": "Նուրի, կատու, 1 տարեկան",
+              "ru": "Нури, кошка, 1 год",
+              "en": "Nuri, cat, 1 y."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": "sona",
+      "username": "sona-avetisyan",
+      "joined_days_ago": 60,
+      "translations": {
+        "name": {
+          "hy": "Սոնա Ավետիսյան",
+          "ru": "Сона Аветисян",
+          "en": "Sona Avetisyan"
+        },
+        "initials": {
+          "hy": "ՍԱ",
+          "ru": "СА",
+          "en": "SA"
+        },
+        "city": {
+          "hy": "Երևան, Աջափնյակ",
+          "ru": "Ереван, Ачапняк",
+          "en": "Yerevan, Ajapnyak"
+        },
+        "bio": {
+          "hy": "Փնտրում եմ ճագարների այլ տերերի՝ փորձով կիսվելու համար։",
+          "ru": "Ищу других владельцев кроликов, чтобы делиться опытом.",
+          "en": "Looking for other rabbit owners to swap experience."
+        },
+        "pets": [
+          {
+            "emoji": "🐹",
+            "name": {
+              "hy": "Պուշոկ, ճագար, 6 ամս.",
+              "ru": "Пушок, кролик, 6 мес.",
+              "en": "Pushok, rabbit, 6 mo."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": "hayk",
+      "username": "hayk-manukyan",
+      "joined_days_ago": 330,
+      "translations": {
+        "name": {
+          "hy": "Հայկ Մանուկյան",
+          "ru": "Айк Манукян",
+          "en": "Hayk Manukyan"
+        },
+        "initials": {
+          "hy": "ՀՄ",
+          "ru": "АМ",
+          "en": "HM"
+        },
+        "city": {
+          "hy": "Վանաձոր",
+          "ru": "Ванадзор",
+          "en": "Vanadzor"
+        },
+        "bio": {
+          "hy": "Ակվարիումներով զբաղվում եմ տասը տարի։",
+          "ru": "Занимаюсь аквариумами десять лет.",
+          "en": "Ten years of fishkeeping."
+        },
+        "pets": [
+          {
+            "emoji": "🐠",
+            "name": {
+              "hy": "Ակվարիում, 120 լ",
+              "ru": "Аквариум, 120 л",
+              "en": "Aquarium, 120 l"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": "davit",
+      "username": "davit-hovhannisyan",
+      "joined_days_ago": 270,
+      "translations": {
+        "name": {
+          "hy": "Դավիթ Հովհաննիսյան",
+          "ru": "Давид Ованнисян",
+          "en": "Davit Hovhannisyan"
+        },
+        "initials": {
+          "hy": "ԴՀ",
+          "ru": "ДО",
+          "en": "DH"
+        },
+        "city": {
+          "hy": "Գյումրի",
+          "ru": "Гюмри",
+          "en": "Gyumri"
+        },
+        "bio": {
+          "hy": "Տանը կրիա և պուդել։ Այո, նրանք ընկերներ են։",
+          "ru": "Дома черепаха и пудель. Да, они дружат.",
+          "en": "A tortoise and a poodle at home. Yes, they get along."
+        },
+        "pets": [
+          {
+            "emoji": "🐢",
+            "name": {
+              "hy": "Տոտո, ցամաքային կրիա",
+              "ru": "Тото, сухопутная черепаха",
+              "en": "Toto, tortoise"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": "vahe",
+      "username": "vahe-simonyan",
+      "joined_days_ago": 380,
+      "translations": {
+        "name": {
+          "hy": "Վահե Սիմոնյան",
+          "ru": "Ваге Симонян",
+          "en": "Vahe Simonyan"
+        },
+        "initials": {
+          "hy": "ՎՍ",
+          "ru": "ВС",
+          "en": "VS"
+        },
+        "city": {
+          "hy": "Դիլիջան",
+          "ru": "Дилижан",
+          "en": "Dilijan"
+        },
+        "bio": {
+          "hy": "Ձիեր, լեռներ և երկար արշավներ։",
+          "ru": "Лошади, горы и долгие походы.",
+          "en": "Horses, mountains and long treks."
+        },
+        "pets": [
+          {
+            "emoji": "🐎",
+            "name": {
+              "hy": "Արագած, ձի, 7 տարեկան",
+              "ru": "Арагац, конь, 7 лет",
+              "en": "Aragats, horse, 7 y."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": "narek",
+      "username": "narek-vardanyan",
+      "joined_days_ago": 45,
+      "translations": {
+        "name": {
+          "hy": "Նարեկ Վարդանյան",
+          "ru": "Нарек Варданян",
+          "en": "Narek Vardanyan"
+        },
+        "initials": {
+          "hy": "ՆՎ",
+          "ru": "НВ",
+          "en": "NV"
+        },
+        "city": {
+          "hy": "Երևան, Արաբկիր",
+          "ru": "Ереван, Арабкир",
+          "en": "Yerevan, Arabkir"
+        },
+        "bio": {
+          "hy": "Փնտրում եմ ընկերակիցներ Ռեքսի հետ զբոսանքների համար։",
+          "ru": "Ищу компанию для прогулок с Рексом.",
+          "en": "Looking for company on walks with Rex."
+        },
+        "pets": [
+          {
+            "emoji": "🐕‍🦺",
+            "name": {
+              "hy": "Ռեքս, հովվաշուն",
+              "ru": "Рекс, овчарка",
+              "en": "Rex, shepherd"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "posts": [
+    {
+      "user": "ani",
+      "category": "dogs",
+      "topic": "stories",
+      "text": {
+        "hy": "Արչին այսօր առաջին անգամ ձյուն տեսավ և կես ժամ հրաժարվում էր տուն մտնել։ Կարծես իսկական լեռնային շուն է մեծանում ❄️",
+        "ru": "Арчи сегодня впервые увидел снег и полчаса отказывался заходить домой. Кажется, у нас растёт настоящий горный пёс ❄️",
+        "en": "Archie saw snow for the first time today and refused to come inside for half an hour. Looks like we are raising a real mountain dog ❄️"
+      },
+      "pet": {
+        "hy": "Արչի, գամփռ, 4 ամս.",
+        "ru": "Арчи, гампр, 4 мес.",
+        "en": "Archie, gampr, 4 mo."
+      },
+      "city": {
+        "hy": "Երևան, Արաբկիր",
+        "ru": "Ереван, Арабкир",
+        "en": "Yerevan, Arabkir"
+      },
+      "photo": {
+        "emoji": "🐕",
+        "tint": "from-sky-100 to-blue-200"
+      },
+      "likes": 148,
+      "minutes_ago": 26,
+      "comments": [
+        {
+          "user": "narek",
+          "text": {
+            "hy": "Իսկական գամփռ է։ Մերն էլ ձյան մեջ ժամերով պառկում է։",
+            "ru": "Настоящий гампр! Наш тоже часами лежит в снегу.",
+            "en": "A true gampr! Ours lies in the snow for hours too."
+          },
+          "minutes_ago": 10,
+          "replies": [
+            {
+              "user": "ani",
+              "text": {
+                "hy": "Այո, տուն չի ուզում գալ 😄",
+                "ru": "Да, домой вообще не хочет 😄",
+                "en": "Yes, he does not want to come home at all 😄"
+              },
+              "minutes_ago": 5
+            },
+            {
+              "user": "lilit",
+              "text": {
+                "hy": "Գամփռները ձյունը պաշտում են։",
+                "ru": "Гампры обожают снег.",
+                "en": "Gamprs adore snow."
+              },
+              "minutes_ago": 5
+            }
+          ]
+        },
+        {
+          "user": "lilit",
+          "text": {
+            "hy": "Ինչ սիրունն է 😍 Լուսանկարներ էլի դրեք։",
+            "ru": "Какой красавец 😍 Выкладывайте ещё фото!",
+            "en": "So handsome 😍 Post more photos!"
+          },
+          "minutes_ago": 10,
+          "replies": []
+        }
+      ]
+    },
+    {
+      "user": "tigran",
+      "category": "cats",
+      "topic": "questions",
+      "text": {
+        "hy": "Տեղափոխվելուց հետո կատուն երրորդ օրն է վատ է ուտում, բայց խաղում է և ջուր խմում։ Սա սթրե՞ս է, թե արդեն պետք է բժշկի գնալ։ Ո՞վ է նման բանի հանդիպել։",
+        "ru": "Кот третий день плохо ест после переезда, но играет и пьёт воду. Это стресс или уже пора к врачу? Кто сталкивался?",
+        "en": "Our cat has barely eaten for three days since we moved, but he plays and drinks water. Is it stress, or is it time to see a vet? Has anyone been through this?"
+      },
+      "pet": {
+        "hy": "Բարս, բրիտանական, 3 տարեկան",
+        "ru": "Барс, британец, 3 года",
+        "en": "Bars, British Shorthair, 3 y."
+      },
+      "city": {
+        "hy": "Գյումրի",
+        "ru": "Гюмри",
+        "en": "Gyumri"
+      },
+      "photo": null,
+      "likes": 17,
+      "minutes_ago": 62,
+      "comments": [
+        {
+          "user": "aram",
+          "text": {
+            "hy": "Եթե խաղում է և ջուր է խմում, 2–3 օրը սթրեսի համար նորմալ է։ Բայց եթե մինչև վաղը չուտի, բերեք ստուգման։",
+            "ru": "Если играет и пьёт, 2–3 дня для стресса — норма. Но если до завтра не начнёт есть, привозите на осмотр.",
+            "en": "If he plays and drinks, 2–3 days is normal for stress. But if he is not eating by tomorrow, bring him in."
+          },
+          "minutes_ago": 40,
+          "replies": [
+            {
+              "user": "tigran",
+              "text": {
+                "hy": "Շնորհակալություն, բժիշկ։ Վաղը առավոտյան կգրեմ՝ ինչպես է։",
+                "ru": "Спасибо, доктор! Завтра утром напишу, как он.",
+                "en": "Thank you, doctor! I will write tomorrow morning how he is."
+              },
+              "minutes_ago": 30
+            }
+          ]
+        },
+        {
+          "user": "mariam",
+          "text": {
+            "hy": "Մերը տեղափոխվելուց հետո նույնն էր։ Օգնեց հին ծածկոցը՝ ծանոթ հոտով։",
+            "ru": "У нашей после переезда было так же. Помог старый плед со знакомым запахом.",
+            "en": "Ours was the same after moving. An old blanket with a familiar smell helped."
+          },
+          "minutes_ago": 40,
+          "replies": []
+        },
+        {
+          "user": "ani",
+          "text": {
+            "hy": "Փորձեք թաց կեր տաքացնել, հոտն ավելի ուժեղ է լինում։",
+            "ru": "Попробуйте подогреть влажный корм — запах сильнее.",
+            "en": "Try warming up wet food — the smell is stronger."
+          },
+          "minutes_ago": 60,
+          "replies": []
+        }
+      ]
+    },
+    {
+      "user": "lilit",
+      "category": "dogs",
+      "topic": "meetups",
+      "text": {
+        "hy": "Շաբաթ օրը ժամը 11:00-ին փոքր ցեղատեսակների շների հետ հավաքվում ենք Հաղթանակի զբոսայգում։ Արդեն վեցն ենք, միացեք՝ ձագերին ընկերներ են պետք։",
+        "ru": "В субботу в 11:00 собираемся с маленькими породами в парке Ахтанак. Нас уже шестеро, присоединяйтесь — щенкам нужна компания!",
+        "en": "On Saturday at 11:00 we are meeting in Victory Park with small breeds. Six of us so far — join in, the puppies need company!"
+      },
+      "pet": {
+        "hy": "Լունա, թոյ-պուդել, 5 ամս.",
+        "ru": "Луна, той-пудель, 5 мес.",
+        "en": "Luna, toy poodle, 5 mo."
+      },
+      "city": {
+        "hy": "Երևան, Դավթաշեն",
+        "ru": "Ереван, Давташен",
+        "en": "Yerevan, Davtashen"
+      },
+      "photo": {
+        "emoji": "🐩",
+        "tint": "from-violet-100 to-purple-200"
+      },
+      "likes": 64,
+      "minutes_ago": 183,
+      "comments": [
+        {
+          "user": "davit",
+          "text": {
+            "hy": "Մենք Չարլիի հետ կգանք։",
+            "ru": "Мы с Чарли придём!",
+            "en": "Charlie and I will be there!"
+          },
+          "minutes_ago": 120,
+          "replies": []
+        },
+        {
+          "user": "sona",
+          "text": {
+            "hy": "Իսկ ճագարներով կարելի՞ է 🙂",
+            "ru": "А с кроликами можно? 🙂",
+            "en": "Are rabbits allowed? 🙂"
+          },
+          "minutes_ago": 120,
+          "replies": [
+            {
+              "user": "lilit",
+              "text": {
+                "hy": "Իհարկե, եկեք։ Միայն փոխադրիչով, շները հետաքրքրասեր են։",
+                "ru": "Конечно, приходите! Только в переноске — собаки любопытные.",
+                "en": "Of course, come along! Just bring a carrier — the dogs are curious."
+              },
+              "minutes_ago": 60
+            },
+            {
+              "user": "sona",
+              "text": {
+                "hy": "Պայմանավորվեցինք 🐇",
+                "ru": "Договорились 🐇",
+                "en": "Deal 🐇"
+              },
+              "minutes_ago": 60
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "user": "gayane",
+      "category": "dogs",
+      "topic": "tips",
+      "text": {
+        "hy": "Ձմռանը զբոսանքից հետո թաթերը լվացեք գոլ ջրով. մայթերի աղը չորացնում է բարձիկները։ Մեզ օգնեց թաթերի մոմը՝ քսում ենք դուրս գալուց առաջ։",
+        "ru": "Зимой после прогулки мойте лапы тёплой водой: реагенты с тротуаров сушат подушечки. Нам помог воск для лап — мажем перед выходом.",
+        "en": "In winter, wash paws with warm water after a walk: pavement salt dries out the pads. Paw wax helped us — we apply it before going out."
+      },
+      "pet": {
+        "hy": "Զանգակ, ռետրիվեր, 2 տարեկան",
+        "ru": "Зангак, ретривер, 2 года",
+        "en": "Zangak, retriever, 2 y."
+      },
+      "city": {
+        "hy": "Աբովյան",
+        "ru": "Абовян",
+        "en": "Abovyan"
+      },
+      "photo": {
+        "emoji": "🦮",
+        "tint": "from-amber-100 to-yellow-200"
+      },
+      "likes": 203,
+      "minutes_ago": 1504,
+      "comments": [
+        {
+          "user": "narek",
+          "text": {
+            "hy": "Շնորհակալություն, չգիտեի մոմի մասին։ Որտեղի՞ց եք գնում։",
+            "ru": "Спасибо, не знал про воск. Где покупаете?",
+            "en": "Thanks, I did not know about the wax. Where do you buy it?"
+          },
+          "minutes_ago": 1500,
+          "replies": [
+            {
+              "user": "gayane",
+              "text": {
+                "hy": "Ցանկացած կենդանիների խանութում կա, մոտ 3 000 դրամ։",
+                "ru": "Есть в любом зоомагазине, около 3 000 драм.",
+                "en": "Any pet shop has it, around 3,000 AMD."
+              },
+              "minutes_ago": 1499
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "user": "aram",
+      "category": "birds",
+      "topic": "stories",
+      "text": {
+        "hy": "Քեշան սովորեց ասել «Բարև ձեզ» և հիմա ողջունում է ամեն հյուրի։ Ճիշտ է, առավոտյան ժամը վեցին նույնպես։",
+        "ru": "Кеша выучил «Барев дзез» и теперь здоровается с каждым гостем. Правда, в шесть утра тоже.",
+        "en": "Kesha has learned to say “Barev dzez” and now greets every guest. At six in the morning, too."
+      },
+      "pet": {
+        "hy": "Քեշա, ալիքավոր թութակ",
+        "ru": "Кеша, волнистый попугай",
+        "en": "Kesha, budgerigar"
+      },
+      "city": {
+        "hy": "Վանաձոր",
+        "ru": "Ванадзор",
+        "en": "Vanadzor"
+      },
+      "photo": {
+        "emoji": "🦜",
+        "tint": "from-emerald-100 to-teal-200"
+      },
+      "likes": 96,
+      "minutes_ago": 1505,
+      "comments": [
+        {
+          "user": "lilit",
+          "text": {
+            "hy": "Ժամը վեցի՞ն 😂 Համբերություն ձեզ։",
+            "ru": "В шесть утра 😂 Терпения вам!",
+            "en": "At six in the morning 😂 Good luck!"
+          },
+          "minutes_ago": 1500,
+          "replies": []
+        }
+      ]
+    },
+    {
+      "user": "mariam",
+      "category": "cats",
+      "topic": "tips",
+      "text": {
+        "hy": "Եթե կատուն քերում է բազմոցը, ճանկասրիչը դրեք հենց բազմոցի կողքին, ոչ թե անկյունում։ Մեզ մոտ մեկ շաբաթում աշխատեց։",
+        "ru": "Если кошка дерёт диван, поставьте когтеточку прямо рядом с ним, а не в углу. У нас сработало за неделю.",
+        "en": "If your cat scratches the sofa, put the scratching post right next to it, not in a corner. It worked for us within a week."
+      },
+      "pet": {
+        "hy": "Նուրի, կատու, 1 տարեկան",
+        "ru": "Нури, кошка, 1 год",
+        "en": "Nuri, cat, 1 y."
+      },
+      "city": {
+        "hy": "Երևան, Կենտրոն",
+        "ru": "Ереван, Кентрон",
+        "en": "Yerevan, Kentron"
+      },
+      "photo": {
+        "emoji": "🐈",
+        "tint": "from-rose-100 to-pink-200"
+      },
+      "likes": 121,
+      "minutes_ago": 2886,
+      "comments": [
+        {
+          "user": "tigran",
+          "text": {
+            "hy": "Աշխատեց։ Ավելացնեմ՝ ճանկասրիչը պետք է կայուն լինի, թե չէ կատուն չի օգտագործի։",
+            "ru": "Сработало! Добавлю: когтеточка должна стоять устойчиво, иначе кот ею не пользуется.",
+            "en": "It worked! One more thing: the post has to be stable, or the cat will not use it."
+          },
+          "minutes_ago": 2880,
+          "replies": []
+        },
+        {
+          "user": "ani",
+          "text": {
+            "hy": "Վաղը կփորձենք, բազմոցն արդեն ափսոս է։",
+            "ru": "Завтра попробуем, диван уже жалко.",
+            "en": "We will try tomorrow — the poor sofa."
+          },
+          "minutes_ago": 2880,
+          "replies": []
+        }
+      ]
+    },
+    {
+      "user": "sona",
+      "category": "rodents",
+      "topic": "questions",
+      "text": {
+        "hy": "Ո՞վ գիտի՝ Երևանում որտեղ կարելի է լավ խոտ գնել ճագարի համար։ Խանութի խոտը շատ փոշոտ է։",
+        "ru": "Подскажите, где в Ереване купить хорошее сено для кролика? Магазинное очень пыльное.",
+        "en": "Does anyone know where to buy good hay for a rabbit in Yerevan? The shop one is very dusty."
+      },
+      "pet": {
+        "hy": "Պուշոկ, ճագար, 6 ամս.",
+        "ru": "Пушок, кролик, 6 мес.",
+        "en": "Pushok, rabbit, 6 mo."
+      },
+      "city": {
+        "hy": "Երևան, Աջափնյակ",
+        "ru": "Ереван, Ачапняк",
+        "en": "Yerevan, Ajapnyak"
+      },
+      "photo": null,
+      "likes": 22,
+      "minutes_ago": 2887,
+      "comments": [
+        {
+          "user": "davit",
+          "text": {
+            "hy": "Մալաթիայի շուկայում լավ խոտ են ծախում, թարմ է և առանց փոշու։",
+            "ru": "На рынке в Малатии продают хорошее сено, свежее и без пыли.",
+            "en": "The Malatia market sells good hay, fresh and dust-free."
+          },
+          "minutes_ago": 2880,
+          "replies": [
+            {
+              "user": "sona",
+              "text": {
+                "hy": "Շնորհակալություն, շաբաթ օրը կգնամ։",
+                "ru": "Спасибо, в субботу съезжу!",
+                "en": "Thanks, I will go on Saturday!"
+              },
+              "minutes_ago": 2879
+            }
+          ]
+        },
+        {
+          "user": "mariam",
+          "text": {
+            "hy": "Համայնքում «Համստերներ, ճագարներ» մատակարարների ցուցակ կա։",
+            "ru": "В сообществе «Хомяки, кролики» есть список поставщиков.",
+            "en": "The Hamsters & rabbits community has a list of suppliers."
+          },
+          "minutes_ago": 2880,
+          "replies": []
+        }
+      ]
+    },
+    {
+      "user": "hayk",
+      "category": "fish",
+      "topic": "stories",
+      "text": {
+        "hy": "Երեք ամիս անց ակվարիումը վերջապես հավասարակշռվեց. ջուրը թափանցիկ է, նեոնները բազմացան։ Համբերությունն արդարացավ։",
+        "ru": "Через три месяца аквариум наконец устоялся: вода прозрачная, неоны дали потомство. Терпение окупилось.",
+        "en": "After three months the tank has finally settled: the water is clear and the neon tetras have bred. Patience paid off."
+      },
+      "pet": {
+        "hy": "Ակվարիում, 120 լ",
+        "ru": "Аквариум, 120 л",
+        "en": "Aquarium, 120 l"
+      },
+      "city": {
+        "hy": "Վանաձոր",
+        "ru": "Ванадзор",
+        "en": "Vanadzor"
+      },
+      "photo": {
+        "emoji": "🐠",
+        "tint": "from-cyan-100 to-sky-200"
+      },
+      "likes": 58,
+      "minutes_ago": 4328,
+      "comments": [
+        {
+          "user": "aram",
+          "text": {
+            "hy": "Շնորհավորում եմ։ Նեոնների բազմացումը հեշտ բան չէ։",
+            "ru": "Поздравляю! Развести неонов — это непросто.",
+            "en": "Congratulations! Breeding neons is not easy."
+          },
+          "minutes_ago": 4320,
+          "replies": [
+            {
+              "user": "hayk",
+              "text": {
+                "hy": "Շնորհակալություն։ Ինքս էլ չէի սպասում։",
+                "ru": "Спасибо! Сам не ожидал.",
+                "en": "Thanks! I did not expect it myself."
+              },
+              "minutes_ago": 4319
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "user": "davit",
+      "category": "reptiles",
+      "topic": "tips",
+      "text": {
+        "hy": "Կրիային ձմռանը անպայման պետք է ուլտրամանուշակագույն լամպ. առանց դրա պատյանը փափկում է։ Լամպը փոխեք տարին մեկ։",
+        "ru": "Черепахе зимой обязательно нужна ультрафиолетовая лампа: без неё размягчается панцирь. Меняйте лампу раз в год.",
+        "en": "A tortoise needs a UV lamp in winter: without it the shell softens. Replace the lamp once a year."
+      },
+      "pet": {
+        "hy": "Տոտո, ցամաքային կրիա",
+        "ru": "Тото, сухопутная черепаха",
+        "en": "Toto, tortoise"
+      },
+      "city": {
+        "hy": "Գյումրի",
+        "ru": "Гюмри",
+        "en": "Gyumri"
+      },
+      "photo": {
+        "emoji": "🐢",
+        "tint": "from-lime-100 to-green-200"
+      },
+      "likes": 41,
+      "minutes_ago": 5769,
+      "comments": [
+        {
+          "user": "sona",
+          "text": {
+            "hy": "Իսկ օրական քանի՞ ժամ պետք է միացված լինի։",
+            "ru": "А сколько часов в день она должна гореть?",
+            "en": "How many hours a day should it be on?"
+          },
+          "minutes_ago": 4320,
+          "replies": [
+            {
+              "user": "davit",
+              "text": {
+                "hy": "10–12 ժամ, ցերեկը։ Գիշերն անջատում ենք։",
+                "ru": "10–12 часов, днём. На ночь выключаем.",
+                "en": "10–12 hours, during the day. We switch it off at night."
+              },
+              "minutes_ago": 4319
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "user": "vahe",
+      "category": "other",
+      "topic": "meetups",
+      "text": {
+        "hy": "Գարնանը Դիլիջանում ձիավարների արշավ ենք կազմակերպում։ Ով ձի ունի և ուզում է միանալ, գրեք մեկնաբանություններում։",
+        "ru": "Весной собираем конный поход по Дилижану. У кого есть лошадь и желание присоединиться — пишите в комментариях.",
+        "en": "We are planning a horse trek around Dilijan in spring. If you have a horse and want to join, leave a comment."
+      },
+      "pet": {
+        "hy": "Արագած, ձի, 7 տարեկան",
+        "ru": "Арагац, конь, 7 лет",
+        "en": "Aragats, horse, 7 y."
+      },
+      "city": {
+        "hy": "Դիլիջան",
+        "ru": "Дилижан",
+        "en": "Dilijan"
+      },
+      "photo": {
+        "emoji": "🐎",
+        "tint": "from-orange-100 to-amber-200"
+      },
+      "likes": 37,
+      "minutes_ago": 7210,
+      "comments": [
+        {
+          "user": "narek",
+          "text": {
+            "hy": "Հետաքրքիր է։ Մոտավորապես ո՞ր ամսին։",
+            "ru": "Интересно! Примерно в каком месяце?",
+            "en": "Sounds great! Roughly which month?"
+          },
+          "minutes_ago": 4320,
+          "replies": [
+            {
+              "user": "vahe",
+              "text": {
+                "hy": "Ապրիլի վերջին, երբ ճանապարհները չորանան։",
+                "ru": "В конце апреля, когда подсохнут тропы.",
+                "en": "At the end of April, once the trails dry out."
+              },
+              "minutes_ago": 4319
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

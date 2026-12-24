@@ -6,7 +6,7 @@
 
 | Путь | Назначение |
 |---|---|
-| `backend/` | Laravel 12, REST API (`/api/v1`) |
+| `backend/` | Laravel 12, REST API (`/api/v1`), обновления в реальном времени (Reverb) |
 | `frontend/` | Vue 3, TypeScript, Vite, Pinia, Tailwind CSS |
 | `docs/` | Архитектура, база данных, API, план разработки |
 | `scripts/` | Служебные скрипты |
@@ -27,14 +27,23 @@ cp .env.example .env        # затем задать DB_PASSWORD (буквы, �
 php artisan key:generate
 ../scripts/create-database.sh   # создаёт базу и пользователя, нужен sudo
 php artisan migrate
-php artisan serve           # http://localhost:8000, проверка: /up
+php artisan db:seed         # демо-посты, комментарии и профили
 
 # Frontend
 cd frontend
 nvm use
 npm install
-npm run dev                 # http://localhost:5173
 ```
+
+Ключи сервера реального времени (`REVERB_APP_*` в `backend/.env`) создаёт `php artisan reverb:install`.
+
+## Запуск
+
+```bash
+scripts/dev.sh              # API, сервер реального времени и сайт; остановка — Ctrl+C
+```
+
+Сайт: http://127.0.0.1:5173. По отдельности: `php artisan serve` (порт 8000), `php artisan reverb:start` (порт 8080), `npm run dev` (порт 5173).
 
 ## Проверки
 
